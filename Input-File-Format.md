@@ -18,3 +18,7 @@ The minimum number of signers is 1 (not having a signer is not allowed). The num
 
 ### Tabs
 ### Body
+
+## Comments
+The input file allows comments in its contents.
+Any line starting with # or ; or // would be skipped.
